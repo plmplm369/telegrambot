@@ -1,3 +1,4 @@
+
 #!/usr/bin/env python3
 import sys
 print("===== Bot starting (海南真实查询版) =====")
@@ -17,16 +18,16 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 # ============================================================================
 #  ⚠️ 以下所有配置必须替换为您的真实值！
 # ============================================================================
-BOT_TOKEN = ""   # 您t Token（已填）
+BOT_TOKEN = "8783963839:AAH9FPdj6Mj2Jbi-9_7xEfIT5vUMRltYJoM"   # 您的 Bot Token（已填）
 
 # 以下从浏览器抓包获取（必须替换！）
 BASE_COOKIES = {
-    "cna": "REPL_CNA_HERE",
-    "JSESSIONID": "REPLACESIONID_HERE",
-    "SESSION": "REPLASION_HERE",
-    "SERVERID": "REPLACE_SRID_HERE",
+    "cna": "REPLACE_CNA_HERE",
+    "JSESSIONID": "REPLACE_JSESSIONID_HERE",
+    "SESSION": "REPLACE_SESSION_HERE",
+    "SERVERID": "REPLACE_SERVERID_HERE",
 }
-ZWFW_TOKEN = "REPLACE_ZWFWN_HERE"
+ZWFW_TOKEN = "REPLACE_ZWFW_TOKEN_HERE"
 
 # 其他参数（通常无需改动）
 FIXED_NAME = "刘德华"
